@@ -1,0 +1,19 @@
+# shipment-quote-price-watch
+
+> A typed Python service for competitor quote checks and shipment evidence.
+
+## What this repository proves
+
+User outcome: A copyable typed workflow that turns a competitor quote into a checkout decision and shipment record.
+Use case: logistics quote review
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: web.search, web.scrape, cron.create, vector.collection.create, vector.upsert
+Runnable entry points: see README.md
+Verification sources: `tests/test_price_watch.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
